@@ -188,7 +188,8 @@ BEGIN
               FROM (SELECT PriceMonth FROM stg.GoldPrice GROUP BY PriceMonth
                      HAVING COUNT(*) > 1 OR MIN(GoldPrice) <= 0) g;
 
-    SELECT TestName, BadRows, CASE WHEN BadRows = 0 THEN 'OK' ELSE 'HIBA' END AS Result FROM @t;
+    IF @RunId IS NULL
+        SELECT TestName, BadRows, CASE WHEN BadRows = 0 THEN 'OK' ELSE 'HIBA' END AS Result FROM @t;
 
     -- on failure: write the failed test names to the log and raise an error
     IF EXISTS (SELECT 1 FROM @t WHERE BadRows > 0)
