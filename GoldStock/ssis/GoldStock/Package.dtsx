@@ -11,8 +11,8 @@
   DTS:LocaleID="1038"
   DTS:ObjectName="Package"
   DTS:PackageType="5"
-  DTS:VersionBuild="71"
-  DTS:VersionGUID="{69745C28-BFAC-4E91-9E9E-7D73BA3740FD}">
+  DTS:VersionBuild="72"
+  DTS:VersionGUID="{F94EF086-B602-4486-81A9-01C02314B20F}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -4738,7 +4738,7 @@ public class Variables
                       dataType="System.String"><![CDATA[UTF8]]></arrayElement>
                     <arrayElement
                       dataType="System.String"><![CDATA[<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="Current" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <ProjectTypeGuids>{30D016F9-3734-4E33-A861-5E7D899E18F3};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -4750,9 +4750,10 @@ public class Variables
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>SC_02e961dd8728444db87413e0b81391ed</RootNamespace>
     <AssemblyName>SC_02e961dd8728444db87413e0b81391ed</AssemblyName>
-    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.7</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <ResolveAssemblyReferenceIgnoreTargetFrameworkAttributeVersionMismatch>true</ResolveAssemblyReferenceIgnoreTargetFrameworkAttributeVersionMismatch>
+    <TargetFrameworkProfile></TargetFrameworkProfile>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
     <DebugSymbols>true</DebugSymbols>
@@ -4863,22 +4864,22 @@ namespace SC_02e961dd8728444db87413e0b81391ed.Properties {
                       dataType="System.String"><![CDATA[UTF16LE]]></arrayElement>
                     <arrayElement
                       dataType="System.String"><![CDATA[<?xml version="1.0" encoding="UTF-16" standalone="yes"?>
-<c:Project xmlns:c="http://schemas.microsoft.com/codeprojectml/2010/08/main" xmlns:msb="http://schemas.microsoft.com/developer/msbuild/2003" runtimeVersion="3.0" schemaVersion="1.0">
+<c:Project xmlns:c="http://schemas.microsoft.com/codeprojectml/2010/08/main" xmlns:msb="http://schemas.microsoft.com/developer/msbuild/2003" runtimeVersion="4.0" schemaVersion="1.0">
   <msb:PropertyGroup>
-    <msb:Language>msBuild</msb:Language>
     <msb:CodeName>SC_02e961dd8728444db87413e0b81391ed</msb:CodeName>
+    <msb:Language>msBuild</msb:Language>
     <msb:DisplayName>SC_02e961dd8728444db87413e0b81391ed</msb:DisplayName>
-    <msb:ProjectId>{10D47D1C-3E8F-4A21-B456-ABDA3292B55C}</msb:ProjectId>
+    <msb:ProjectId>{6A55FDF9-9577-482A-A162-A0097DC86398}</msb:ProjectId>
   </msb:PropertyGroup>
   <msb:ItemGroup>
     <msb:Project Include="SC_02e961dd8728444db87413e0b81391ed.csproj" />
     <msb:File Include="ComponentWrapper.cs" />
+    <msb:File Include="main.cs" />
+    <msb:File Include="BufferWrapper.cs" />
     <msb:File Include="Properties\Settings.settings" />
     <msb:File Include="Properties\AssemblyInfo.cs" />
     <msb:File Include="Properties\Resources.resx" />
     <msb:File Include="Properties\Resources.Designer.cs" />
-    <msb:File Include="main.cs" />
-    <msb:File Include="BufferWrapper.cs" />
     <msb:File Include="Properties\Settings.Designer.cs" />
   </msb:ItemGroup>
 </c:Project>]]></arrayElement>
@@ -5015,14 +5016,14 @@ namespace SC_02e961dd8728444db87413e0b81391ed.Properties {
                     <arrayElement
                       dataType="System.String"><![CDATA[TVqQAAMAAAAEAAAA//8AALgAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAgAAAAA4fug4AtAnNIbgBTM0hVGhpcyBwcm9ncmFtIGNhbm5vdCBiZSBydW4gaW4gRE9TIG1v
-ZGUuDQ0KJAAAAAAAAABQRQAATAEDAM12A2sAAAAAAAAAAOAAIiALATAAAB4AAAAIAAAAAAAAkj0A
+ZGUuDQ0KJAAAAAAAAABQRQAATAEDAOIrC2sAAAAAAAAAAOAAIiALATAAAB4AAAAIAAAAAAAAjj0A
 AAAgAAAAQAAAAAAAEAAgAAAAAgAABAAAAAAAAAAGAAAAAAAAAACAAAAAAgAAAAAAAAMAYIUAABAA
-ABAAAAAAEAAAEAAAAAAAABAAAAAAAAAAAAAAAEA9AABPAAAAAEAAAEgEAAAAAAAAAAAAAAAAAAAA
+ABAAAAAAEAAAEAAAAAAAABAAAAAAAAAAAAAAADw9AABPAAAAAEAAAEgEAAAAAAAAAAAAAAAAAAAA
 AAAAAGAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-AAAAIAAACAAAAAAAAAAAAAAACCAAAEgAAAAAAAAAAAAAAC50ZXh0AAAAmB0AAAAgAAAAHgAAAAIA
+AAAAIAAACAAAAAAAAAAAAAAACCAAAEgAAAAAAAAAAAAAAC50ZXh0AAAAlB0AAAAgAAAAHgAAAAIA
 AAAAAAAAAAAAAAAAACAAAGAucnNyYwAAAEgEAAAAQAAAAAYAAAAgAAAAAAAAAAAAAAAAAABAAABA
-LnJlbG9jAAAMAAAAAGAAAAACAAAAJgAAAAAAAAAAAAAAAAAAQAAAQgAAAAAAAAAAAAAAAAAAAAB0
-PQAAAAAAAEgAAAACAAUAACUAAIgXAAABAAAAAAAAAIg8AAC4AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+LnJlbG9jAAAMAAAAAGAAAAACAAAAJgAAAAAAAAAAAAAAAAAAQAAAQgAAAAAAAAAAAAAAAAAAAABw
+PQAAAAAAAEgAAAACAAUAACUAAIQXAAABAAAAAAAAAIQ8AAC4AAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAABswBwAWAgAAAQAAEQJ7AgAABG8UAAAGF40hAAABJRYfL51v
 EAAACgoCewIAAARvFQAABgsCewIAAARvFgAABhiNIQAAASUWHyydJRcfO50XbxEAAAoMcxIAAAol
 IP///39vEwAACg0XEwRzFAAAChMFEQUoFQAACm8WAAAKCBMGFhMHOIABAAARBhEHmm8XAAAKEwgb
@@ -5046,7 +5047,7 @@ AAp0IgAAASoeAig1AAAKKq5+BgAABC0ecrYBAHDQBwAAAig6AAAKbzsAAApzPAAACoAGAAAEfgYA
 AAQqGn4HAAAEKh4CgAcAAAQqGn4IAAAEKh4CKD0AAAoqLnMcAAAGgAgAAAQqHgJ7CQAABCoiAgN9
 CQAABCoeAnsKAAAEKiICA30KAAAEKgAAAEJTSkIBAAEAAAAAAAwAAAB2NC4wLjMwMzE5AAAAAAUA
 bAAAACAIAAAjfgAAjAgAACQKAAAjU3RyaW5ncwAAAACwEgAAKAIAACNVUwDYFAAAEAAAACNHVUlE
-AAAA6BQAAKACAAAjQmxvYgAAAAAAAAACAAABVxWiCQkLAAAA+gEzABYAAAEAAAAzAAAACQAAAAoA
+AAAA6BQAAJwCAAAjQmxvYgAAAAAAAAACAAABVxWiCQkLAAAA+gEzABYAAAEAAAAzAAAACQAAAAoA
 AAAiAAAAEgAAAD0AAAAWAAAAAgAAAAUAAAAOAAAAEQAAAAMAAAABAAAABwAAAAEAAAABAAAAAQAA
 AAAAqgQBAAAAAAAGAFMDbAcGAOcDbAcGAJ8CWQcPAOAHAAAGAMwCwgUGADYDwgUGABcDwgUGAM4D
 wgUGAHMDwgUGAIwDwgUGAOMCwgUGAP4COwQKAKcDmwEOABUHogUSABIJ5ggSANQF5ggGAF4AqABH
@@ -5074,8 +5075,8 @@ ABEBzQh1ADEBKgd9AHEAIgSIAAwANAefABQASgmvABwADwS6ABEBFgq+AOkA6QHDAMkA1AjIABwA
 BQSvABQAoAm6AEkBKgIGAFEBdQRbADEBaAV9ALEAQgfSALEALwXcALEADwUBAFkBQgcQALEA+QkG
 ALEA8QgGALEA9Ai6ANEAQgcGANEAfQDmANEASAjtAKEAQgcGANEAHgjzAGkBJgX5ANEA5AkAAXEB
 tQkGAYkBgAENAYkBCQoWAeEAQgccAQEBQgcGAC4ACwDUAS4AEwDdAS4AGwD8AS4AIwAFAi4AKwAu
-Ai4AMwAuAi4AOwAuAi4AQwAFAi4ASwA0Ai4AUwAuAi4AWwBLAkMAYwCZAuMAcwCZAgEBawCZAiEB
-awCZAkEBawCZAkkBewD8AWkBewD8AcADawCZAuADawCZAgAEawCZAiAEawCZAhsA4gADAAEABgAH
+Ai4AMwAuAi4AOwAuAi4AQwAFAi4ASwA0Ai4AUwAuAi4AWwBLAkMAYwCVAuMAcwCVAgEBawCVAiEB
+awCVAkEBawCVAkkBewD8AWkBewD8AcADawCVAuADawCVAgAEawCVAiAEawCVAhsA4gADAAEABgAH
 AAcACgAIAAwACQANAAAAvQasAQAAAQWwAQAANgK0AQAA7ASwAQAANAG5AQAA1gSwAQAAGwWsAQAA
 SAWsAQAAowisAQAAqQa9AQAA9gHCAQAACgnHAQAATQKsAQAAJALMAQEABAADAAEABQAFAAEABgAH
 AAEABwAJAAEACAALAAEACQANAAIAFAAPAAIAFQARAAIAFgATAAIAGAAVAAIAGQAXAAEAGgAXAAIA
@@ -5138,7 +5139,7 @@ bwAgAHQAaABlACAAYwBvAGwAdQBtAG4AIABpAG4AcwB0AGUAYQBkAC4AABFPAHUAdABwAHUAdAAg
 ADAAABVBAHAAaQBCAGEAcwBlAFUAcgBsAAARTABvAGEAZABGAHIAbwBtAAAPVABpAGMAawBlAHIA
 cwAAcVMAQwBfADAAMgBlADkANgAxAGQAZAA4ADcAMgA4ADQANAA0AGQAYgA4ADcANAAxADMAZQAw
 AGIAOAAxADMAOQAxAGUAZAAuAFAAcgBvAHAAZQByAHQAaQBlAHMALgBSAGUAcwBvAHUAcgBjAGUA
-cwAAqQazHwBCR0e8Hct3DwFYNQAEIAEBCAMgAAEFIAEBEREEIAEBDgUgAQEReSIHEQ4OHQ4SOQIS
+cwAAD3KHSr2hIECgaOQLpKIc8gAEIAEBCAMgAAEFIAEBEREEIAEBDgUgAQEReSIHEQ4OHQ4SOQIS
 PR0OCA4ODggSQQIVEUkBEiQSJBURTQENBSABDh0DCSACHQ4dAxGAjQUAABKAkQYgAQESgJEDIAAO
 BAABDg4FAAEOHQ4EIAEODgUgABKAmQcABA4ODg4OCiAGAQgODg4IEAIGMAEBHgAOCAoBFRJFARIk
 BhUSRQESJAggABURSQETAAYVEUkBEiQEIAATAAUVEU0BDQMgAAIEAAECDgQAABJ1CQADEWUODhKA
@@ -5148,13 +5149,13 @@ AwYSGAMGEgwDBhJpAwYScQMGEnUDBhIgAgYOBgYVEU0BDQQgAQECBSABARFlBCABAQ0LIAQBCB0I
 HRJdEmEFIAEBEmkEAAAScQUAAQESdQQAABIgAwAAAQcgABURTQENCCABARURTQENAygADgMoAAIE
 KAARZQMoAA0ECAAScQQIABJ1BAgAEiAHKAAVEU0BDQgBAAgAAAAAAB4BAAEAVAIWV3JhcE5vbkV4
 Y2VwdGlvblRocm93cwEIAQACAAAAAAAoAQAjU0NfMDJlOTYxZGQ4NzI4NDQ0ZGI4NzQxM2UwYjgx
-MzkxZWQAAAUBAAAAABYBABFDb3B5cmlnaHQgQCAgMjAyNgAATQEAHC5ORVRGcmFtZXdvcmssVmVy
-c2lvbj12NC43LjIBAFQOFEZyYW1ld29ya0Rpc3BsYXlOYW1lFC5ORVQgRnJhbWV3b3JrIDQuNy4y
-BAEAAAAAALQAAADOyu++AQAAAJEAAABsU3lzdGVtLlJlc291cmNlcy5SZXNvdXJjZVJlYWRlciwg
-bXNjb3JsaWIsIFZlcnNpb249NC4wLjAuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tl
-bj1iNzdhNWM1NjE5MzRlMDg5I1N5c3RlbS5SZXNvdXJjZXMuUnVudGltZVJlc291cmNlU2V0AgAA
-AAAAAAAAAAAAUEFEUEFEULQAAABoPQAAAAAAAAAAAACCPQAAACAAAAAAAAAAAAAAAAAAAAAAAAAA
-AAAAdD0AAAAAAAAAAAAAAABfQ29yRGxsTWFpbgBtc2NvcmVlLmRsbAAAAAAA/yUAIAAQAAAAAAAA
+MzkxZWQAAAUBAAAAABYBABFDb3B5cmlnaHQgQCAgMjAyNgAASQEAGi5ORVRGcmFtZXdvcmssVmVy
+c2lvbj12NC43AQBUDhRGcmFtZXdvcmtEaXNwbGF5TmFtZRIuTkVUIEZyYW1ld29yayA0LjcEAQAA
+AAAAtAAAAM7K774BAAAAkQAAAGxTeXN0ZW0uUmVzb3VyY2VzLlJlc291cmNlUmVhZGVyLCBtc2Nv
+cmxpYiwgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3
+N2E1YzU2MTkzNGUwODkjU3lzdGVtLlJlc291cmNlcy5SdW50aW1lUmVzb3VyY2VTZXQCAAAAAAAA
+AAAAAABQQURQQURQtAAAAGQ9AAAAAAAAAAAAAH49AAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAABw
+PQAAAAAAAAAAAAAAAF9Db3JEbGxNYWluAG1zY29yZWUuZGxsAAAAAAD/JQAgABAAAAAAAAAAAAAA
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEA
 EAAAABgAAIAAAAAAAAAAAAAAAAAAAAEAAQAAADAAAIAAAAAAAAAAAAAAAAAAAAEAAAAAAEgAAABY
@@ -5183,7 +5184,7 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAADAAAAJQ9AAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAADAAAAJA9AAAAAAAAAAAA
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
@@ -5492,6 +5493,14 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
           Id="Package\Dimenziók"
           TopLeft="351.666647452448,162.933332200315" />
         <NodeLayout
+          Size="132.8,41.6"
+          Id="Package\ETL tesztek"
+          TopLeft="473.333307471542,393.866664762232" />
+        <NodeLayout
+          Size="168,41.6"
+          Id="Package\Export Python CSV"
+          TopLeft="265.833318808841,421.79999752303" />
+        <NodeLayout
           Size="199.2,41.6"
           Id="Package\Heti-havi-éves aggregálás"
           TopLeft="25.8333319218623,418.999997414549" />
@@ -5499,6 +5508,10 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
           Size="92,41.6"
           Id="Package\Init"
           TopLeft="64.1666631607547,25.1333331585592" />
+        <NodeLayout
+          Size="115.2,41.6"
+          Id="Package\Lezárás"
+          TopLeft="481.666640349561,460.33333098895" />
         <NodeLayout
           Size="144.8,41.6"
           Id="Package\Napi ténytábla"
@@ -5567,6 +5580,62 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
                     Point3="123.488880237937,8.19999998192004" />
                   <mssgle:LineSegment
                     End="275.499979510904,8.19999998192004" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 10]"
+          TopLeft="433.833318808841,442.59999752303">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="39.4999886627004,-27.9333327607979"
+              Start="0,0"
+              End="31.9999886627004,-27.9333327607979">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="15.7499943313502,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="15.7499943313502,0"
+                    Point2="19.7499943313502,0"
+                    Point3="19.7499943313502,-4" />
+                  <mssgle:LineSegment
+                    End="19.7499943313502,-23.9333327607979" />
+                  <mssgle:CubicBezierSegment
+                    Point1="19.7499943313502,-23.9333327607979"
+                    Point2="19.7499943313502,-27.9333327607979"
+                    Point3="23.7499943313502,-27.9333327607979" />
+                  <mssgle:LineSegment
+                    End="31.9999886627004,-27.9333327607979" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 11]"
+          TopLeft="539.499973910551,435.466664762232">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,24.8666662267183"
+              Start="0,0"
+              End="0,17.3666662267183">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,17.3666662267183" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -5765,10 +5834,6 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="168,41.6"
-          Id="Package\Export Python CSV"
-          TopLeft="265.833318808841,421.79999752303" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 9]"
           TopLeft="225.033331921862,441.199997468789">
@@ -5791,73 +5856,21 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="132.8,41.6"
-          Id="Package\ETL tesztek"
-          TopLeft="473.333307471542,393.866664762232" />
-        <EdgeLayout
-          Id="Package.PrecedenceConstraints[Constraint 10]"
-          TopLeft="433.833318808841,442.59999752303">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="39.4999886627004,-27.9333327607979"
-              Start="0,0"
-              End="31.9999886627004,-27.9333327607979">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="15.7499943313502,0" />
-                  <mssgle:CubicBezierSegment
-                    Point1="15.7499943313502,0"
-                    Point2="19.7499943313502,0"
-                    Point3="19.7499943313502,-4" />
-                  <mssgle:LineSegment
-                    End="19.7499943313502,-23.9333327607979" />
-                  <mssgle:CubicBezierSegment
-                    Point1="19.7499943313502,-23.9333327607979"
-                    Point2="19.7499943313502,-27.9333327607979"
-                    Point3="23.7499943313502,-27.9333327607979" />
-                  <mssgle:LineSegment
-                    End="31.9999886627004,-27.9333327607979" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="115.2,41.6"
-          Id="Package\Lezárás"
-          TopLeft="481.666640349561,460.33333098895" />
-        <EdgeLayout
-          Id="Package.PrecedenceConstraints[Constraint 11]"
-          TopLeft="539.499973910551,435.466664762232">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,24.8666662267183"
-              Start="0,0"
-              End="0,17.3666662267183">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,17.3666662267183" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
       </GraphLayout>
     </LayoutInfo>
   </Package>
+  <DtsEventHandler
+    design-time-name="Package.EventHandlers[OnError]">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="150.4,41.6"
+          Id="Package.EventHandlers[OnError]\Hiba naplózása"
+          TopLeft="364.999994561076,59.9999991059303" />
+      </GraphLayout>
+    </LayoutInfo>
+  </DtsEventHandler>
   <TaskHost
     design-time-name="Package\Arany CSV → stage">
     <LayoutInfo>
@@ -5934,9 +5947,7 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
-              RelativePosition="Any" />
+            <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
@@ -5958,9 +5969,7 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <mssgm:EdgeLabel
-              BoundingBox="0,0,0,0"
-              RelativePosition="Any" />
+            <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
       </GraphLayout>
@@ -6201,324 +6210,156 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
     </Properties>
   </PipelineComponentMetadata>
   <TaskHost
-    design-time-name="Package\Heti-havi-éves aggregálás">
+    design-time-name="Package\Export Python CSV">
     <LayoutInfo>
       <GraphLayout
-        Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
-          Size="123.2,41.6"
-          Id="Package\Heti-havi-éves aggregálás\Napi árak"
-          TopLeft="61.9999990761281,34.9999994784594" />
+          Size="161.6,41.6"
+          Id="Package\Export Python CSV\UsaAndGold CSV"
+          TopLeft="84.9999987334013,160.999997600913" />
         <NodeLayout
-          Size="117.6,41.6"
-          Id="Package\Heti-havi-éves aggregálás\Elosztás"
-          TopLeft="55.999999165535,145.99999782443" />
-        <NodeLayout
-          Size="156.8,41.6"
-          Id="Package\Heti-havi-éves aggregálás\Dest FactWeekly"
-          TopLeft="26.6666666004393,314.629624811183" />
-        <NodeLayout
-          Size="103.2,41.6"
-          Id="Package\Heti-havi-éves aggregálás\Hétfő"
-          TopLeft="51.9999992251396,242.999996379018" />
+          Size="142.4,41.6"
+          Id="Package\Export Python CSV\USA és arany"
+          TopLeft="90.9999986439943,62.9999990612269" />
         <EdgeLayout
-          Id="Package\Heti-havi-éves aggregálás.Paths[OLE DB Source Output]"
-          TopLeft="123.599999076128,76.5999994784594">
+          Id="Package\Export Python CSV.Paths[OLE DB Source Output]"
+          TopLeft="163.999998688698,104.599999061227">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-8.79999991059304,69.3999983459711"
+              EndConnector="0,56.3999985396862"
               Start="0,0"
-              End="-8.79999991059304,61.8999983459711">
+              End="0,48.8999985396862">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,30.6999991729856" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,30.6999991729856"
-                    Point2="0,34.6999991729856"
-                    Point3="-4,34.6999991729856" />
-                  <mssgle:LineSegment
-                    End="-4.79999991059304,34.6999991729856" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-4.79999991059304,34.6999991729856"
-                    Point2="-8.79999991059304,34.6999991729856"
-                    Point3="-8.79999991059304,38.6999991729856" />
-                  <mssgle:LineSegment
-                    End="-8.79999991059304,61.8999983459711" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Heti-havi-éves aggregálás.Paths[Multicast Output 1]"
-          TopLeft="114.799999165535,187.59999782443">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-11.1999999403954,55.3999985545874"
-              Start="0,0"
-              End="-11.1999999403954,47.8999985545874">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,23.6999992772937" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,23.6999992772937"
-                    Point2="0,27.6999992772937"
-                    Point3="-4,27.6999992772937" />
-                  <mssgle:LineSegment
-                    End="-7.1999999403954,27.6999992772937" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-7.1999999403954,27.6999992772937"
-                    Point2="-11.1999999403954,27.6999992772937"
-                    Point3="-11.1999999403954,31.6999992772937" />
-                  <mssgle:LineSegment
-                    End="-11.1999999403954,47.8999985545874" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <EdgeLayout
-          Id="Package\Heti-havi-éves aggregálás.Paths[Hétfői ár]"
-          TopLeft="104.333332912789,284.599996379018">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,30.029628432165"
-              Start="0,0"
-              End="0,22.529628432165">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,22.529628432165" />
+                    End="0,48.8999985396862" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-19.72369140625,6.0973337473325,39.4473828125,10.3349609375"
+              BoundingBox="0,0,0,0"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Export Python CSV\USA és arany">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Heti-havi-éves aggregálás">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
-          Size="101.6,41.6"
-          Id="Package\Heti-havi-éves aggregálás\Éves"
-          TopLeft="249.907393753069,238.29629472266" />
-        <EdgeLayout
-          Id="Package\Heti-havi-éves aggregálás.Paths[Multicast Output 2]"
-          TopLeft="114.799999165535,187.59999782443">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="185.907394587534,50.6962968982301"
-              Start="0,0"
-              End="185.907394587534,43.1962968982301">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,21.348148449115" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,21.348148449115"
-                    Point2="0,25.348148449115"
-                    Point3="4,25.348148449115" />
-                  <mssgle:LineSegment
-                    End="181.907394587534,25.348148449115" />
-                  <mssgle:CubicBezierSegment
-                    Point1="181.907394587534,25.348148449115"
-                    Point2="185.907394587534,25.348148449115"
-                    Point3="185.907394587534,29.348148449115" />
-                  <mssgle:LineSegment
-                    End="185.907394587534,43.1962968982301" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
+          Size="158.4,41.6"
+          Id="Package\Heti-havi-éves aggregálás\Rendezés CPI-re"
+          TopLeft="794.518477439146,301.25925781955" />
+        <NodeLayout
+          Size="126.4,41.6"
+          Id="Package\Heti-havi-éves aggregálás\Ár + arany"
+          TopLeft="519.444416063252,378.296293999457" />
         <NodeLayout
           Size="152,41.6"
           Id="Package\Heti-havi-éves aggregálás\Dest FactYearly"
           TopLeft="231.666654008959,302.466664563351" />
-        <EdgeLayout
-          Id="Package\Heti-havi-éves aggregálás.Paths[Aggregate Output 1]"
-          TopLeft="304.187023881014,279.89629472266">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,22.5703698406911"
-              Start="0,0"
-              End="0,15.0703698406911">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,15.0703698406911" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
         <NodeLayout
-          Size="124.8,41.6"
-          Id="Package\Heti-havi-éves aggregálás\Havi átlag"
-          TopLeft="440.740716659729,226.962961570128" />
-        <EdgeLayout
-          Id="Package\Heti-havi-éves aggregálás.Paths[Multicast Output 3]"
-          TopLeft="142.199999165535,187.59999782443">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="360.940717494194,39.3629637456975"
-              Start="0,0"
-              End="360.940717494194,31.8629637456975">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,9.70284990703882" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,9.70284990703882"
-                    Point2="0,13.7028499070388"
-                    Point3="4,13.7028499070388" />
-                  <mssgle:LineSegment
-                    End="356.940717494194,13.7028499070388" />
-                  <mssgle:CubicBezierSegment
-                    Point1="356.940717494194,13.7028499070388"
-                    Point2="360.940717494194,13.7028499070388"
-                    Point3="360.940717494194,17.7028499070388" />
-                  <mssgle:LineSegment
-                    End="360.940717494194,31.8629637456975" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
-        <NodeLayout
-          Size="166.4,41.6"
-          Id="Package\Heti-havi-éves aggregálás\Rendezés hónapra"
-          TopLeft="407.407385147649,303.037035115192" />
-        <EdgeLayout
-          Id="Package\Heti-havi-éves aggregálás.Paths[Aggregate Output 11]"
-          TopLeft="503.140716659729,268.562961570128">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="-12.5333315120803,34.4740735450645"
-              Start="0,0"
-              End="-12.5333315120803,26.9740735450645">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,13.2370367725322" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,13.2370367725322"
-                    Point2="0,17.2370367725322"
-                    Point3="-4,17.2370367725322" />
-                  <mssgle:LineSegment
-                    End="-8.53333151208034,17.2370367725322" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-8.53333151208034,17.2370367725322"
-                    Point2="-12.5333315120803,17.2370367725322"
-                    Point3="-12.5333315120803,21.2370367725322" />
-                  <mssgle:LineSegment
-                    End="-12.5333315120803,26.9740735450645" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
+          Size="123.2,41.6"
+          Id="Package\Heti-havi-éves aggregálás\Napi árak"
+          TopLeft="61.9999990761281,34.9999994784594" />
         <NodeLayout
           Size="140.8,41.6"
           Id="Package\Heti-havi-éves aggregálás\Arany (stage)"
           TopLeft="607.407374220131,227.925924526394" />
         <NodeLayout
+          Size="131.2,41.6"
+          Id="Package\Heti-havi-éves aggregálás\CPI (stage)"
+          TopLeft="780.296254002756,219.555554028794" />
+        <NodeLayout
+          Size="124.8,41.6"
+          Id="Package\Heti-havi-éves aggregálás\Havi átlag"
+          TopLeft="440.740716659729,226.962961570128" />
+        <NodeLayout
           Size="163.2,41.6"
           Id="Package\Heti-havi-éves aggregálás\Rendezés aranyra"
           TopLeft="601.851818968118,307.851849896525" />
-        <EdgeLayout
-          Id="Package\Heti-havi-éves aggregálás.Paths[OLE DB Source Output1]"
-          TopLeft="680.629596594124,269.525924526394">
-          <EdgeLayout.Curve>
-            <mssgle:Curve
-              StartConnector="{assembly:Null}"
-              EndConnector="0,38.325925370131"
-              Start="0,0"
-              End="0,30.825925370131">
-              <mssgle:Curve.Segments>
-                <mssgle:SegmentCollection
-                  Capacity="5">
-                  <mssgle:LineSegment
-                    End="0,30.825925370131" />
-                </mssgle:SegmentCollection>
-              </mssgle:Curve.Segments>
-            </mssgle:Curve>
-          </EdgeLayout.Curve>
-          <EdgeLayout.Labels>
-            <EdgeLabelCollection />
-          </EdgeLayout.Labels>
-        </EdgeLayout>
         <NodeLayout
-          Size="126.4,41.6"
-          Id="Package\Heti-havi-éves aggregálás\Ár + arany"
-          TopLeft="519.444416063252,378.296293999457" />
+          Size="101.6,41.6"
+          Id="Package\Heti-havi-éves aggregálás\Éves"
+          TopLeft="249.907393753069,238.29629472266" />
+        <NodeLayout
+          Size="117.6,41.6"
+          Id="Package\Heti-havi-éves aggregálás\Elosztás"
+          TopLeft="55.999999165535,145.99999782443" />
+        <NodeLayout
+          Size="166.4,41.6"
+          Id="Package\Heti-havi-éves aggregálás\Rendezés hónapra"
+          TopLeft="407.407385147649,303.037035115192" />
+        <NodeLayout
+          Size="103.2,41.6"
+          Id="Package\Heti-havi-éves aggregálás\Hétfő"
+          TopLeft="51.9999992251396,242.999996379018" />
+        <NodeLayout
+          Size="191.2,41.6"
+          Id="Package\Heti-havi-éves aggregálás\Aranyban és reálértéken"
+          TopLeft="650.740710285344,511.851849293856" />
+        <NodeLayout
+          Size="159.2,41.6"
+          Id="Package\Heti-havi-éves aggregálás\Dest FactMonthly"
+          TopLeft="386.851835814708,510.666664697947" />
+        <NodeLayout
+          Size="156.8,41.6"
+          Id="Package\Heti-havi-éves aggregálás\Dest FactWeekly"
+          TopLeft="26.6666666004393,314.629624811183" />
+        <NodeLayout
+          Size="104.8,41.6"
+          Id="Package\Heti-havi-éves aggregálás\+ CPI"
+          TopLeft="667.407376041384,429.333331003012" />
         <EdgeLayout
-          Id="Package\Heti-havi-éves aggregálás.Paths[Sort Output]"
-          TopLeft="490.607385147649,344.637035115192">
+          Id="Package\Heti-havi-éves aggregálás.Paths[Sort Output2]"
+          TopLeft="873.718477439146,342.85925781955">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="72.3036975822701,33.6592588842651"
+              EndConnector="-137.777768064429,86.4740731834628"
               Start="0,0"
-              End="72.3036975822701,26.1592588842651">
+              End="-137.777768064429,78.9740731834628">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,15.9431108889271" />
+                    End="0,47.1042267084224" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,15.9431108889271"
-                    Point2="0,19.9431108889271"
-                    Point3="4,19.9431108889271" />
+                    Point1="0,47.1042267084224"
+                    Point2="0,51.1042267084224"
+                    Point3="-4,51.1042267084224" />
                   <mssgle:LineSegment
-                    End="68.3036975822701,19.9431108889271" />
+                    End="-133.777768064429,51.1042267084224" />
                   <mssgle:CubicBezierSegment
-                    Point1="68.3036975822701,19.9431108889271"
-                    Point2="72.3036975822701,19.9431108889271"
-                    Point3="72.3036975822701,23.9431108889271" />
+                    Point1="-133.777768064429,51.1042267084224"
+                    Point2="-137.777768064429,51.1042267084224"
+                    Point3="-137.777768064429,55.1042267084224" />
                   <mssgle:LineSegment
-                    End="72.3036975822701,26.1592588842651" />
+                    End="-137.777768064429,78.9740731834628" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
@@ -6552,17 +6393,47 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="131.2,41.6"
-          Id="Package\Heti-havi-éves aggregálás\CPI (stage)"
-          TopLeft="780.296254002756,219.555554028794" />
-        <NodeLayout
-          Size="158.4,41.6"
-          Id="Package\Heti-havi-éves aggregálás\Rendezés CPI-re"
-          TopLeft="794.518477439146,301.25925781955" />
+        <EdgeLayout
+          Id="Package\Heti-havi-éves aggregálás.Paths[Sort Output]"
+          TopLeft="490.607385147649,344.637035115192">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="72.3036975822701,33.6592588842651"
+              Start="0,0"
+              End="72.3036975822701,26.1592588842651">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,15.9431108889271" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,15.9431108889271"
+                    Point2="0,19.9431108889271"
+                    Point3="4,19.9431108889271" />
+                  <mssgle:LineSegment
+                    End="68.3036975822701,19.9431108889271" />
+                  <mssgle:CubicBezierSegment
+                    Point1="68.3036975822701,19.9431108889271"
+                    Point2="72.3036975822701,19.9431108889271"
+                    Point3="72.3036975822701,23.9431108889271" />
+                  <mssgle:LineSegment
+                    End="72.3036975822701,26.1592588842651" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
         <EdgeLayout
           Id="Package\Heti-havi-éves aggregálás.Paths[OLE DB Source Output2]"
           TopLeft="845.896254002756,261.155554028794">
@@ -6594,79 +6465,179 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="104.8,41.6"
-          Id="Package\Heti-havi-éves aggregálás\+ CPI"
-          TopLeft="667.407376041384,429.333331003012" />
         <EdgeLayout
-          Id="Package\Heti-havi-éves aggregálás.Paths[Merge Join Output]"
-          TopLeft="645.844416063252,399.096293999457">
+          Id="Package\Heti-havi-éves aggregálás.Paths[OLE DB Source Output1]"
+          TopLeft="680.629596594124,269.525924526394">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="73.9629599781315,30.2370370035553"
+              EndConnector="0,38.325925370131"
               Start="0,0"
-              End="73.9629599781315,22.7370370035553">
+              End="0,30.825925370131">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="69.9629599781315,0" />
-                  <mssgle:CubicBezierSegment
-                    Point1="69.9629599781315,0"
-                    Point2="73.9629599781315,0"
-                    Point3="73.9629599781315,4" />
-                  <mssgle:LineSegment
-                    End="73.9629599781315,22.7370370035553" />
+                    End="0,30.825925370131" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
-          Id="Package\Heti-havi-éves aggregálás.Paths[Sort Output2]"
-          TopLeft="873.718477439146,342.85925781955">
+          Id="Package\Heti-havi-éves aggregálás.Paths[OLE DB Source Output]"
+          TopLeft="123.599999076128,76.5999994784594">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-137.777768064429,86.4740731834628"
+              EndConnector="-8.79999991059304,69.3999983459711"
               Start="0,0"
-              End="-137.777768064429,78.9740731834628">
+              End="-8.79999991059304,61.8999983459711">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,47.1042267084224" />
+                    End="0,30.6999991729856" />
                   <mssgle:CubicBezierSegment
-                    Point1="0,47.1042267084224"
-                    Point2="0,51.1042267084224"
-                    Point3="-4,51.1042267084224" />
+                    Point1="0,30.6999991729856"
+                    Point2="0,34.6999991729856"
+                    Point3="-4,34.6999991729856" />
                   <mssgle:LineSegment
-                    End="-133.777768064429,51.1042267084224" />
+                    End="-4.79999991059304,34.6999991729856" />
                   <mssgle:CubicBezierSegment
-                    Point1="-133.777768064429,51.1042267084224"
-                    Point2="-137.777768064429,51.1042267084224"
-                    Point3="-137.777768064429,55.1042267084224" />
+                    Point1="-4.79999991059304,34.6999991729856"
+                    Point2="-8.79999991059304,34.6999991729856"
+                    Point3="-8.79999991059304,38.6999991729856" />
                   <mssgle:LineSegment
-                    End="-137.777768064429,78.9740731834628" />
+                    End="-8.79999991059304,61.8999983459711" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="191.2,41.6"
-          Id="Package\Heti-havi-éves aggregálás\Aranyban és reálértéken"
-          TopLeft="650.740710285344,511.851849293856" />
+        <EdgeLayout
+          Id="Package\Heti-havi-éves aggregálás.Paths[Multicast Output 3]"
+          TopLeft="142.199999165535,187.59999782443">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="360.940717494194,39.3629637456975"
+              Start="0,0"
+              End="360.940717494194,31.8629637456975">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,9.70284990703882" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,9.70284990703882"
+                    Point2="0,13.7028499070388"
+                    Point3="4,13.7028499070388" />
+                  <mssgle:LineSegment
+                    End="356.940717494194,13.7028499070388" />
+                  <mssgle:CubicBezierSegment
+                    Point1="356.940717494194,13.7028499070388"
+                    Point2="360.940717494194,13.7028499070388"
+                    Point3="360.940717494194,17.7028499070388" />
+                  <mssgle:LineSegment
+                    End="360.940717494194,31.8629637456975" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Heti-havi-éves aggregálás.Paths[Multicast Output 2]"
+          TopLeft="114.799999165535,187.59999782443">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="185.907394587534,50.6962968982301"
+              Start="0,0"
+              End="185.907394587534,43.1962968982301">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.348148449115" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,21.348148449115"
+                    Point2="0,25.348148449115"
+                    Point3="4,25.348148449115" />
+                  <mssgle:LineSegment
+                    End="181.907394587534,25.348148449115" />
+                  <mssgle:CubicBezierSegment
+                    Point1="181.907394587534,25.348148449115"
+                    Point2="185.907394587534,25.348148449115"
+                    Point3="185.907394587534,29.348148449115" />
+                  <mssgle:LineSegment
+                    End="185.907394587534,43.1962968982301" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Heti-havi-éves aggregálás.Paths[Multicast Output 1]"
+          TopLeft="114.799999165535,187.59999782443">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-11.1999999403954,55.3999985545874"
+              Start="0,0"
+              End="-11.1999999403954,47.8999985545874">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,23.6999992772937" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,23.6999992772937"
+                    Point2="0,27.6999992772937"
+                    Point3="-4,27.6999992772937" />
+                  <mssgle:LineSegment
+                    End="-7.1999999403954,27.6999992772937" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-7.1999999403954,27.6999992772937"
+                    Point2="-11.1999999403954,27.6999992772937"
+                    Point3="-11.1999999403954,31.6999992772937" />
+                  <mssgle:LineSegment
+                    End="-11.1999999403954,47.8999985545874" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
         <EdgeLayout
           Id="Package\Heti-havi-éves aggregálás.Paths[Merge Join Output1]"
           TopLeft="719.807376041384,470.933331003012">
@@ -6698,13 +6669,65 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="159.2,41.6"
-          Id="Package\Heti-havi-éves aggregálás\Dest FactMonthly"
-          TopLeft="386.851835814708,510.666664697947" />
+        <EdgeLayout
+          Id="Package\Heti-havi-éves aggregálás.Paths[Merge Join Output]"
+          TopLeft="645.844416063252,399.096293999457">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="73.9629599781315,30.2370370035553"
+              Start="0,0"
+              End="73.9629599781315,22.7370370035553">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="69.9629599781315,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="69.9629599781315,0"
+                    Point2="73.9629599781315,0"
+                    Point3="73.9629599781315,4" />
+                  <mssgle:LineSegment
+                    End="73.9629599781315,22.7370370035553" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Heti-havi-éves aggregálás.Paths[Hétfői ár]"
+          TopLeft="104.333332912789,284.599996379018">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,30.029628432165"
+              Start="0,0"
+              End="0,22.529628432165">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,22.529628432165" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-19.72369140625,6.0973337473325,39.4473828125,10.3349609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
         <EdgeLayout
           Id="Package\Heti-havi-éves aggregálás.Paths[Derived Column Output]"
           TopLeft="650.740710285344,532.059256995901">
@@ -6724,60 +6747,61 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
-      </GraphLayout>
-    </LayoutInfo>
-  </TaskHost>
-  <PipelineComponentMetadata
-    design-time-name="Package\Heti-havi-éves aggregálás\Napi árak">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <PipelineComponentMetadata
-    design-time-name="Package\Heti-havi-éves aggregálás\Dest FactWeekly">
-    <Properties>
-      <Property>
-        <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
-      </Property>
-    </Properties>
-  </PipelineComponentMetadata>
-  <TaskHost
-    design-time-name="Package\Részvény API → stage">
-    <LayoutInfo>
-      <GraphLayout
-        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
-        <NodeLayout
-          Size="152.8,41.6"
-          Id="Package\Részvény API → stage\StockApiSource"
-          TopLeft="132.499992760519,86.6666660639975" />
-        <NodeLayout
-          Size="152,41.6"
-          Id="Package\Részvény API → stage\Dest StockPrice"
-          TopLeft="129.166659609311,188.933332019515" />
         <EdgeLayout
-          Id="Package\Részvény API → stage.Paths[Output 0]"
-          TopLeft="207.033326184915,128.266666063997">
+          Id="Package\Heti-havi-éves aggregálás.Paths[Aggregate Output 11]"
+          TopLeft="503.140716659729,268.562961570128">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,60.6666659555171"
+              EndConnector="-12.5333315120803,34.4740735450645"
               Start="0,0"
-              End="0,53.1666659555171">
+              End="-12.5333315120803,26.9740735450645">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,53.1666659555171" />
+                    End="0,13.2370367725322" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,13.2370367725322"
+                    Point2="0,17.2370367725322"
+                    Point3="-4,17.2370367725322" />
+                  <mssgle:LineSegment
+                    End="-8.53333151208034,17.2370367725322" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-8.53333151208034,17.2370367725322"
+                    Point2="-12.5333315120803,17.2370367725322"
+                    Point3="-12.5333315120803,21.2370367725322" />
+                  <mssgle:LineSegment
+                    End="-12.5333315120803,26.9740735450645" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Heti-havi-éves aggregálás.Paths[Aggregate Output 1]"
+          TopLeft="304.187023881014,279.89629472266">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,22.5703698406911"
+              Start="0,0"
+              End="0,15.0703698406911">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,15.0703698406911" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -6792,7 +6816,7 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
     </LayoutInfo>
   </TaskHost>
   <PipelineComponentMetadata
-    design-time-name="Package\Részvény API → stage\Dest StockPrice">
+    design-time-name="Package\Heti-havi-éves aggregálás\Dest FactYearly">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
@@ -6805,15 +6829,10 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
     </Properties>
   </PipelineComponentMetadata>
   <PipelineComponentMetadata
-    design-time-name="Package\Heti-havi-éves aggregálás\Dest FactYearly">
+    design-time-name="Package\Heti-havi-éves aggregálás\Napi árak">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
-      </Property>
-      <Property>
-        <Name>TableInfoObjectType</Name>
-        <Value
-          type="q2:string">Table</Value>
       </Property>
     </Properties>
   </PipelineComponentMetadata>
@@ -6846,33 +6865,46 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
       </Property>
     </Properties>
   </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\Heti-havi-éves aggregálás\Dest FactWeekly">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
   <TaskHost
-    design-time-name="Package\Export Python CSV">
+    design-time-name="Package\Részvény API → stage">
     <LayoutInfo>
       <GraphLayout
         Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
         <NodeLayout
-          Size="142.4,41.6"
-          Id="Package\Export Python CSV\USA és arany"
-          TopLeft="90.9999986439943,62.9999990612269" />
+          Size="152.8,41.6"
+          Id="Package\Részvény API → stage\StockApiSource"
+          TopLeft="132.499992760519,86.6666660639975" />
         <NodeLayout
-          Size="161.6,41.6"
-          Id="Package\Export Python CSV\UsaAndGold CSV"
-          TopLeft="84.9999987334013,160.999997600913" />
+          Size="152,41.6"
+          Id="Package\Részvény API → stage\Dest StockPrice"
+          TopLeft="129.166659609311,188.933332019515" />
         <EdgeLayout
-          Id="Package\Export Python CSV.Paths[OLE DB Source Output]"
-          TopLeft="163.999998688698,104.599999061227">
+          Id="Package\Részvény API → stage.Paths[Output 0]"
+          TopLeft="207.033326184915,128.266666063997">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,56.3999985396862"
+              EndConnector="0,60.6666659555171"
               Start="0,0"
-              End="0,48.8999985396862">
+              End="0,53.1666659555171">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,48.8999985396862" />
+                    End="0,53.1666659555171" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -6885,24 +6917,17 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==]]></arrayElement>
     </LayoutInfo>
   </TaskHost>
   <PipelineComponentMetadata
-    design-time-name="Package\Export Python CSV\USA és arany">
+    design-time-name="Package\Részvény API → stage\Dest StockPrice">
     <Properties>
       <Property>
         <Name>DataSourceViewID</Name>
       </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
     </Properties>
   </PipelineComponentMetadata>
-  <DtsEventHandler
-    design-time-name="Package.EventHandlers[OnError]">
-    <LayoutInfo>
-      <GraphLayout
-        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
-        <NodeLayout
-          Size="150.4,41.6"
-          Id="Package.EventHandlers[OnError]\Hiba naplózása"
-          TopLeft="364.999994561076,59.9999991059303" />
-      </GraphLayout>
-    </LayoutInfo>
-  </DtsEventHandler>
 </Objects>]]></DTS:DesignTimeProperties>
 </DTS:Executable>
